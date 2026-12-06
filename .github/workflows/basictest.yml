@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - test
+      - branchy
 
 jobs:
   lab9-basic-tests:
